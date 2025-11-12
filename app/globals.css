@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.glowaffect{
+  animation: glowaffectanimation .6s linear infinite;
+}
+
+@keyframes glowaffectanimation{
+  0%{color: black};
+  60%{color: white}
+  100%{color: black};
+}
